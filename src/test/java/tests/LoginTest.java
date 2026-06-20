@@ -39,6 +39,6 @@ extends BaseTest {
             login.isLoginSuccessful());
 
         System.out.println(
-            "Login Successful");
+            "Login Successfu");
     }
 }

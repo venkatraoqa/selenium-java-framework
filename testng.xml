@@ -1,16 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
 
-<suite name="AutomationSuite">
+<suite name="Automation Exercise Suite" parallel="none">
 
-    <test name="EcommerceFlow">
-
+    <test name="Registration Tests">
         <classes>
-
             <class name="tests.RegistrationTest"/>
-
-            <class name="tests.LoginTest"/>
-
         </classes>
+    </test>
 
+
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+
+    <test name="Product Tests">
+        <classes>
+            <class name="tests.ProductTest"/>
+        </classes>
     </test>
 
 </suite>

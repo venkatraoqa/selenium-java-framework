@@ -17,35 +17,35 @@ public class ProductTest extends BaseTest {
         // Open Application
         // =========================
 
-        driver.get(
-        "https://automationexercise.com/login");
-
-        // =========================
-        // Login Flow
-        // =========================
-
-        LoginPage login =
-                new LoginPage(driver);
-
-        // Existing User Login
-
-        login.login(
-                "test1779709270476@gmail.com",
-                "Test123");
-
-        // Login Validation
-
-        Assert.assertTrue(
-                login.isLoginSuccessful());
-
-        System.out.println(
-                "Login Successful");
+//        driver.get(
+//        "https://automationexercise.com/login");
+//
+//        // =========================
+//        // Login Flow
+//        // =========================
+//
+//        LoginPage login =
+//                new LoginPage(driver);
+//
+//        // Existing User Login
+//
+//        login.login(
+//                "test1779709270476@gmail.com",
+//                "Test123");
+//
+//        // Login Validation
+//
+//        Assert.assertTrue(
+//                login.isLoginSuccessful());
+//
+//        System.out.println(
+//                "Login Successful");
 
         // =========================
         // Close Popup
         // =========================
 
-        login.closePopup();
+//        login.closePopup();
 
         // =========================
         // Product Flow
@@ -96,6 +96,6 @@ public class ProductTest extends BaseTest {
         // =========================
 
         System.out.println(
-                "Product Flow Completed Successfully");
+                "Product Flow Completed Successfull");
     }
 }
